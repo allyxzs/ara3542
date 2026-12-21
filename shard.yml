@@ -1,0 +1,10 @@
+name: ara3542
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Portrait Lighting Storage Estimator — estimates cards and backups for portrait frames: gigabytes, per-card load and archive total (ARA 3542, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3542:
+    main: src/main.cr
