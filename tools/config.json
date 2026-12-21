@@ -1,0 +1,33 @@
+{
+ "n": 3542,
+ "name": "Portrait Lighting Storage Estimator",
+ "function": "estimates cards and backups for portrait frames: gigabytes, per-card load and archive total",
+ "palette": "#f472b6",
+ "layout": "bench",
+ "port": 35420,
+ "defaults": [
+  150.0,
+  45.0,
+  2.0,
+  2.0
+ ],
+ "result": [
+  6.75,
+  3.38,
+  1422.22,
+  20.25
+ ],
+ "inputs": [
+  "Frames / photos",
+  "MB per frame",
+  "Cards",
+  "Backup copies"
+ ],
+ "outputs": [
+  "Total size (GB)",
+  "GB per card",
+  "Frames per 64 GB card",
+  "Archive total with backups (GB)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"44\" r=\"22\" fill=\"#f472b6\"/><path d=\"M22 106 #f472b630 80 90 80 98 106Z\" fill=\"#f472b6\" opacity=\".8\"/></svg>"
+}
